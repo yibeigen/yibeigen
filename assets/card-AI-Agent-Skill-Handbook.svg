@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="176" viewBox="0 0 470 176" role="img" aria-label="AI-Agent-Skill-Handbook">
+  <defs>
+    
+    <linearGradient id="rim-card-ai-agent-skill-handbook" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="35%" stop-color="#a78bfa" stop-opacity="0.28"/>
+      <stop offset="70%" stop-color="#94a3b8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="topEdge-card-ai-agent-skill-handbook" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#a78bfa" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#a78bfa" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bg-ai-agent-skill-handbook" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1527"/>
+      <stop offset="100%" stop-color="#070b14"/>
+    </linearGradient>
+    <radialGradient id="spot-ai-agent-skill-handbook" cx="88%" cy="14%" r="58%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#a78bfa" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip-ai-agent-skill-handbook">
+      <rect x="1" y="1" width="468" height="174" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-ai-agent-skill-handbook)">
+    <rect width="470" height="176" fill="url(#bg-ai-agent-skill-handbook)"/>
+    <rect width="470" height="176" fill="url(#spot-ai-agent-skill-handbook)"/>
+    <rect x="0" y="0" width="470" height="1.8" fill="url(#topEdge-card-ai-agent-skill-handbook)"/>
+
+    <!-- Custom Project Vector Artwork -->
+    
+    <g transform="translate(342, 16)" opacity="0.28">
+      <polygon points="56,12 96,34 56,56 16,34" fill="#a78bfa" fill-opacity="0.22" stroke="#a78bfa" stroke-width="1.6"/>
+      <polygon points="16,34 56,56 56,98 16,76" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
+      <polygon points="96,34 56,56 56,98 96,76" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-width="1.5"/>
+      <line x1="56" y1="34" x2="56" y2="78" stroke="#a78bfa" stroke-width="1.2" stroke-dasharray="3 3"/>
+    </g>
+
+    <!-- Category Pill + Live Stars Pill -->
+    <rect x="22" y="20" width="128" height="22" rx="11" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="86" y="34.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" letter-spacing="0.6" fill="#a78bfa">AGENT ARCHITECTURE</text>
+
+    <rect x="406" y="19" width="42" height="24" rx="12" fill="#111a2e" fill-opacity="0.92" stroke="#fbbf24" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="427" y="34.8" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#fbbf24">★ 3</text>
+
+    <!-- Project Title -->
+    <text x="22" y="74" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif" font-size="20" font-weight="800" letter-spacing="-0.3" fill="#f8fafc">AI-Agent-Skill-Handbook</text>
+
+    <!-- Concise 2-Line Value Proposition -->
+    <text x="22" y="102" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif" font-size="12.5" fill="#cbd5e1">AI Agent Skill 架构与生产级实战全书</text>
+    <text x="22" y="122" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif" font-size="12.5" fill="#94a3b8">专治 Vibe Coding 臃肿失忆 · 开源 6 大防御护栏模具</text>
+
+    <!-- Footer Bar -->
+    <line x1="22" y1="139" x2="448" y2="139" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="28" cy="156" r="4" fill="#e34c26"/>
+    <text x="39" y="160" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#cbd5e1">HTML</text>
+    <text x="76" y="160" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748b">· Meta-Prompt</text>
+    <text x="448" y="160" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#a78bfa">EXPLORE ↗</text>
+  </g>
+
+  <rect x="1" y="1" width="468" height="174" rx="16" fill="none" stroke="url(#rim-card-ai-agent-skill-handbook)" stroke-width="1.3"/>
+</svg>

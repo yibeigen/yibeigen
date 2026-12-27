@@ -31,7 +31,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [[ -n "$(git status --porcelain assets/)" ]]; then
-            git add assets/
+            git add -A assets/
             git commit -m "chore(telemetry): refresh profile SVGs"
             git push
           else

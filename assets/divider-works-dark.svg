@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="42" viewBox="0 0 960 42" role="img" aria-label="精选开源作品">
+  <defs>
+    <linearGradient id="divLine-works-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="40%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="5" width="38" height="22" rx="6" fill="#0e172a" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="19" y="20" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#38bdf8">01</text>
+  <text x="50" y="22" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif" font-size="17" font-weight="800" letter-spacing="0.3" fill="#f1f5f9">精选开源作品</text>
+  <text x="169" y="21" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#94a3b8">// FEATURED BENTO WORKS</text>
+  <text x="960" y="21" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="0.6" fill="#94a3b8">12 CURATED PROJECTS · CLICK ANY CARD</text>
+  <rect x="0" y="35" width="960" height="1.5" rx="0.75" fill="url(#divLine-works-d)"/>
+</svg>
