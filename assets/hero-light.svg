@@ -55,14 +55,14 @@
     <text x="818" y="102" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#18191C">22</text>
 
     <text x="654" y="142" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="500" fill="#878C96">近一年贡献</text>
-    <text x="654" y="182" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#18191C">233</text>
+    <text x="654" y="182" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#18191C">238</text>
 
     <text x="818" y="142" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="500" fill="#878C96">公开仓库</text>
-    <text x="818" y="182" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#18191C">18</text>
+    <text x="818" y="182" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#18191C">19</text>
 
     <text x="654" y="222" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11" font-weight="700" fill="#878C96">近期方向</text>
     <text x="654" y="244" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" fill="#2C2F36">智能体工具<tspan fill="#B5AFA0">  ·  </tspan>内容归档<tspan fill="#B5AFA0">  ·  </tspan>本地效率软件</text>
-    <text x="654" y="264" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" fill="#5B5F69">连续活跃最长 6 天 · 累计活跃 69 天</text>
+    <text x="654" y="264" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" fill="#5B5F69">连续活跃最长 6 天 · 累计活跃 70 天</text>
 
     <path d="M 623.5 38 H 632.5 M 628 33.5 V 42.5" stroke="#B5AFA0" stroke-width="1" stroke-linecap="square"/>
     <path d="M 624 118 H 632 M 628 114 V 122" stroke="#B5AFA0" stroke-width="1" stroke-linecap="square"/>
