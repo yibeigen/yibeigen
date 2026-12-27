@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="36" viewBox="0 0 960 36" role="img" aria-label="精选开源作品">
-  <rect x="0" y="9" width="7" height="7" fill="#FF550D"/>
-  <text x="16" y="18.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="16" font-weight="800" letter-spacing="0.5" fill="#F2F0EA">精选开源作品</text>
-  <text x="960" y="18" text-anchor="end" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" fill="#737985">点击卡片直达仓库</text>
-  <line x1="0" y1="30" x2="960" y2="30" stroke="#3D4452" stroke-width="1"/>
-  <rect x="0" y="29" width="48" height="2" fill="#FF550D"/>
-</svg>

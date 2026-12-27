@@ -1,15 +1,15 @@
-name: Update Profile Telemetry SVGs
+name: Update Profile Activity Pulse
 
 on:
   schedule:
-    - cron: '0 2 * * *' # Daily at 02:00 UTC (10:00 Beijing Time)
+    - cron: '0 2 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  update-svgs:
+  update-pulse:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Generate dual-theme SVGs
+      - name: Refresh transparent pulse SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: yibeigen
@@ -30,9 +30,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [[ -n "$(git status --porcelain assets/)" ]]; then
-            git add -A assets/
-            git commit -m "chore(telemetry): refresh profile SVGs"
+          if [[ -n "$(git status --porcelain assets/pulse-*.svg)" ]]; then
+            git add assets/pulse-light.svg assets/pulse-dark.svg
+            git commit -m "chore: refresh activity pulse"
             git push
           else
             echo "No changes to commit."

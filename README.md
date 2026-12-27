@@ -1,93 +1,67 @@
-<!-- ======================================================= -->
-<!--  艺杯羹 (yibeigen) · 全中文 · 瑞士印刷与实体工业风格主页  -->
-<!-- ======================================================= -->
+<div align="center">
 
-<p align="center">
-  <a href="https://yibeigen.cn/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img src="./assets/hero-light.svg" width="100%" alt="艺杯羹 — 超出代码之外，不在框架之中" />
-    </picture>
-  </a>
-</p>
+<br />
 
-<!-- 快捷入口 -->
-<p align="center">
-  <a href="https://yibeigen.cn/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-site-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/key-site-light.svg" /><img src="./assets/key-site-light.svg" width="24.4%" alt="个人网站" /></picture></a>
-  <a href="https://blog.csdn.net/qq_46987323" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-csdn-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/key-csdn-light.svg" /><img src="./assets/key-csdn-light.svg" width="24.4%" alt="CSDN 博客" /></picture></a>
-  <a href="https://yibeigen.cn/about" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-wechat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/key-wechat-light.svg" /><img src="./assets/key-wechat-light.svg" width="24.4%" alt="公众号" /></picture></a>
-  <a href="mailto:3057454077@qq.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/key-email-light.svg" /><img src="./assets/key-email-light.svg" width="24.4%" alt="联系邮箱" /></picture></a>
-</p>
+# 艺杯羹
 
-<!-- 精选开源作品 -->
-<p align="center">
+**超出代码之外，不在框架之中**
+
+<sub>专注 AI 实战开发、全栈工程与开源工具，把复杂技术拆成随手能用的作品</sub>
+
+<br />
+
+<a href="https://yibeigen.cn/"><strong>进入个人网站 yibeigen.cn →</strong></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://blog.csdn.net/qq_46987323">CSDN 博客</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://yibeigen.cn/about">公众号「艺杯羹」</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="mailto:3057454077@qq.com">联系邮箱</a>
+
+<br />
+
+<sub>阿里云专家博主 &nbsp;·&nbsp; AI Agent 赛道国一队长 &nbsp;·&nbsp; 中国软件杯国三队长 &nbsp;·&nbsp; CSDN 4,000+ 粉丝</sub>
+
+</div>
+
+<br />
+
+---
+
+### 精选开源
+
+- **[wechat-article-exporter](https://github.com/yibeigen/wechat-article-exporter)** — 全网博文批量下载与知识提纯器，支持导出 Markdown、PDF、Word 与电子书（[文档](https://doc.305758.xyz)）
+- **[WeChat-Publisher](https://github.com/yibeigen/WeChat-Publisher)** — 微信公众号全量归档与出版工具，智能滤广告，导出带书签矢量 PDF 与 EPUB（[主页](https://yibeigen.github.io/WeChat-Publisher/)）
+- **[PipTeleprompter](https://github.com/yibeigen/PipTeleprompter)** — 智能语音跟读画中画悬浮提词器，纯本地安全运行，适合录课与直播（[体验](https://pip.305758.xyz/)）
+- **[BiliVault](https://github.com/yibeigen/BiliVault)** — 将 B 站主页与合集一键转为带截图的图文知识库，支持本地转写与 Obsidian 直连（[主页](https://yibeigen.github.io/BiliVault/)）
+- **[tokenburn](https://github.com/yibeigen/tokenburn)** — 聚合可视化 16 款以上主流 AI 编程工具的 Token 用量看板
+- **[hellogate](https://github.com/yibeigen/hellogate)** — 非侵入式 Windows 生物识别应用锁，单文件约 900KB，零依赖不联网
+
+### 更多工具与实践
+
+- **[blogdistiller-mcp](https://github.com/yibeigen/blogdistiller-mcp)** — 面向 AI 智能体的 11 大平台文章抓取归档 MCP 服务
+- **[AI-Agent-Skill-Handbook](https://github.com/yibeigen/AI-Agent-Skill-Handbook)** — 智能体技能架构与实战指南，解决代码臃肿与上下文遗忘
+- **[Code-Slim](https://github.com/yibeigen/Code-Slim)** — 约束代码冗余与模块膨胀的工程规范
+- **[ai-task-troubleshooter](https://github.com/yibeigen/ai-task-troubleshooter)** — 记录报错根因并提炼避坑规则的协作排错工具
+- **[cyber-maze-3d](https://github.com/yibeigen/cyber-maze-3d)** — 基于图论生成树算法的动态活墙三维迷宫游戏
+- **[lianti-copy](https://github.com/yibeigen/lianti-copy)** — 一键复制网页标题与 Markdown 链接的浏览器扩展
+
+<br />
+
+<div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-works-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-works-light.svg" />
-    <img src="./assets/sec-works-light.svg" width="100%" alt="精选开源作品" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pulse-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pulse-light.svg" />
+    <img src="./assets/pulse-light.svg" width="100%" alt="近一年活跃记录" />
   </picture>
-</p>
+</div>
 
-<p align="center">
-  <a href="https://github.com/yibeigen/wechat-article-exporter"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-wechat-article-exporter-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-wechat-article-exporter-light.svg" /><img src="./assets/card-wechat-article-exporter-light.svg" width="49.4%" alt="wechat-article-exporter" /></picture></a>
-  <a href="https://github.com/yibeigen/WeChat-Publisher"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-WeChat-Publisher-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-WeChat-Publisher-light.svg" /><img src="./assets/card-WeChat-Publisher-light.svg" width="49.4%" alt="WeChat-Publisher" /></picture></a>
-</p>
+<br />
 
-<p align="center">
-  <a href="https://github.com/yibeigen/PipTeleprompter"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-PipTeleprompter-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-PipTeleprompter-light.svg" /><img src="./assets/card-PipTeleprompter-light.svg" width="49.4%" alt="PipTeleprompter" /></picture></a>
-  <a href="https://github.com/yibeigen/BiliVault"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-BiliVault-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-BiliVault-light.svg" /><img src="./assets/card-BiliVault-light.svg" width="49.4%" alt="BiliVault" /></picture></a>
-</p>
+---
 
-<p align="center">
-  <a href="https://github.com/yibeigen/tokenburn"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-tokenburn-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-tokenburn-light.svg" /><img src="./assets/card-tokenburn-light.svg" width="49.4%" alt="tokenburn" /></picture></a>
-  <a href="https://github.com/yibeigen/hellogate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-hellogate-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-hellogate-light.svg" /><img src="./assets/card-hellogate-light.svg" width="49.4%" alt="hellogate" /></picture></a>
-</p>
-
-<!-- 其他开源与工具 -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-more-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-more-light.svg" />
-    <img src="./assets/sec-more-light.svg" width="100%" alt="其他开源与工具" />
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://github.com/yibeigen/blogdistiller-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/more-blogdistiller-mcp-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/more-blogdistiller-mcp-light.svg" /><img src="./assets/more-blogdistiller-mcp-light.svg" width="32.7%" alt="blogdistiller-mcp" /></picture></a>
-  <a href="https://github.com/yibeigen/AI-Agent-Skill-Handbook"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/more-AI-Agent-Skill-Handbook-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/more-AI-Agent-Skill-Handbook-light.svg" /><img src="./assets/more-AI-Agent-Skill-Handbook-light.svg" width="32.7%" alt="AI-Agent-Skill-Handbook" /></picture></a>
-  <a href="https://github.com/yibeigen/Code-Slim"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/more-Code-Slim-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/more-Code-Slim-light.svg" /><img src="./assets/more-Code-Slim-light.svg" width="32.7%" alt="Code-Slim" /></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/yibeigen/ai-task-troubleshooter"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/more-ai-task-troubleshooter-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/more-ai-task-troubleshooter-light.svg" /><img src="./assets/more-ai-task-troubleshooter-light.svg" width="32.7%" alt="ai-task-troubleshooter" /></picture></a>
-  <a href="https://github.com/yibeigen/cyber-maze-3d"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/more-cyber-maze-3d-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/more-cyber-maze-3d-light.svg" /><img src="./assets/more-cyber-maze-3d-light.svg" width="32.7%" alt="cyber-maze-3d" /></picture></a>
-  <a href="https://github.com/yibeigen/lianti-copy"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/more-lianti-copy-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/more-lianti-copy-light.svg" /><img src="./assets/more-lianti-copy-light.svg" width="32.7%" alt="lianti-copy" /></picture></a>
-</p>
-
-<!-- 活跃记录与技术分布 -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-telemetry-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-telemetry-light.svg" />
-    <img src="./assets/sec-telemetry-light.svg" width="100%" alt="活跃记录与技术分布" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" /><img src="./assets/telemetry-light.svg" width="100%" alt="近 52 周提交活跃度与代码语言分布" />
-  </picture>
-</p>
-
-<!-- 页脚 -->
-<p align="center">
-  <a href="https://yibeigen.cn/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/colophon-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/colophon-light.svg" />
-      <img src="./assets/colophon-light.svg" width="100%" alt="艺杯羹 — 超出代码之外，不在框架之中" />
-    </picture>
-  </a>
-</p>
+<div align="center">
+  <sub>常用技术：Python · Rust · TypeScript · Java · React · Vue · Astro · Node.js · Docker · Linux · Cloudflare</sub>
+  <br />
+  <sub>前往 <a href="https://yibeigen.cn/"><strong>yibeigen.cn</strong></a> 阅读更多文章与完整作品 &nbsp;·&nbsp; 关注同名公众号「艺杯羹」</sub>
+</div>
