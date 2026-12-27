@@ -1,91 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="308" viewBox="0 0 960 308" role="img" aria-label="艺杯羹 YIBEIGEN — 超出代码之外，不在框架之中">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="284" viewBox="0 0 960 284" role="img" aria-label="艺杯羹 — 超出代码之外，不在框架之中">
   <defs>
     <clipPath id="heroClip-light">
-      <rect x="0.5" y="0.5" width="959" height="307" rx="3"/>
+      <rect x="0.5" y="0.5" width="959" height="283" rx="4"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#heroClip-light)">
-    <!-- Archival Paper / Studio Slate Base -->
-    <rect width="960" height="308" fill="#F7F6F2"/>
+    <rect width="960" height="284" fill="#F7F6F2"/>
 
-    <!-- Top Specification Header Band -->
+    <!-- Top Band -->
     <rect x="0" y="0" width="960" height="38" fill="#FFFFFF"/>
     <line x1="0" y1="38" x2="960" y2="38" stroke="#E5E2D9" stroke-width="1"/>
-
-    <!-- Vermilion Signal Square (Dieter Rams Hardware Indicator) -->
     <rect x="28" y="15" width="8" height="8" fill="#E84800"/>
-    <text x="46" y="23" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#18191C">YIBEIGEN STUDIO<tspan fill="#878C96" font-weight="400" letter-spacing="0.8">   /   PROFILE SPEC. 2026</tspan></text>
+    <text x="44" y="23.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" font-weight="700" letter-spacing="1" fill="#18191C">艺杯羹</text>
+    <text x="96" y="23" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" fill="#878C96">个人开源主页</text>
+    <text x="932" y="23" text-anchor="end" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11" fill="#878C96">中国  ·  yibeigen.cn  ·  数据更新于 2026.12.27</text>
 
-    <text x="932" y="23" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="0.9" fill="#5B5F69">CHINA  ·  YIBEIGEN.CN  ·  SYNC 2026.12.27</text>
+    <!-- Main Vertical Spine -->
+    <line x1="628" y1="38" x2="628" y2="284" stroke="#CCC7BA" stroke-width="1"/>
 
-    <!-- Primary Vertical Structural Spine -->
-    <line x1="636" y1="38" x2="636" y2="308" stroke="#CCC7BA" stroke-width="1"/>
+    <!-- LEFT: Pure Editorial Identity -->
+    <text x="36" y="116" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="56" font-weight="900" letter-spacing="4" fill="#18191C">艺杯羹</text>
+    <rect x="232" y="102" width="12" height="12" fill="#E84800"/>
 
-    <!-- ================================================================ -->
-    <!-- LEFT EDITORIAL ZONE (x = 0 .. 636)                               -->
-    <!-- ================================================================ -->
-    <text x="32" y="76" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#E84800">NO. 01  —  INDEPENDENT BUILDER</text>
+    <!-- Vermilion Accent Rule + Manifesto -->
+    <rect x="38" y="142" width="3.5" height="50" fill="#E84800"/>
+    <text x="54" y="164" font-family="'Songti SC', 'Noto Serif SC', 'STSong', 'SimSun', Georgia, serif" font-size="21" font-weight="700" letter-spacing="1.4" fill="#18191C">超出代码之外，不在框架之中</text>
+    <text x="54" y="189" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" fill="#5B5F69">专注 AI 实战开发、全栈工程与开源工具，把复杂技术拆成随手能用的作品。</text>
 
-    <!-- Monumental Brand Lockup -->
-    <text x="30" y="142" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Segoe UI', -apple-system, sans-serif" font-size="56" font-weight="900" letter-spacing="2" fill="#18191C">艺杯羹</text>
-    <rect x="218" y="130" width="11" height="11" fill="#E84800"/>
-    <text x="242" y="141" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="23" font-weight="600" letter-spacing="3.2" fill="#5B5F69">YIBEIGEN</text>
+    <!-- Subtle Rule + Clean Chinese Credentials (explicit x positioning for bulletproof cross-browser spacing) -->
+    <line x1="36" y1="216" x2="594" y2="216" stroke="#E5E2D9" stroke-width="1"/>
+    <text x="36" y="241" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12.5" font-weight="600" fill="#2C2F36">阿里云专家博主</text>
+    <circle cx="136" cy="236.5" r="1.7" fill="#B5AFA0"/>
+    <text x="148" y="241" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12.5" font-weight="600" fill="#2C2F36">AI Agent 赛道国一队长</text>
+    <circle cx="305" cy="236.5" r="1.7" fill="#B5AFA0"/>
+    <text x="317" y="241" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12.5" font-weight="600" fill="#2C2F36">中国软件杯国三队长</text>
 
-    <!-- Manifesto Quote (Crisp Vermilion Vertical Rule) -->
-    <rect x="32" y="168" width="3" height="44" fill="#E84800"/>
-    <text x="48" y="187" font-family="'Songti SC', 'Noto Serif SC', 'STSong', 'SimSun', Georgia, serif" font-size="19" font-weight="700" letter-spacing="1.2" fill="#18191C">超出代码之外，不在框架之中</text>
-    <text x="48" y="210" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#5B5F69">专注 AI 实战开发、全栈工程与开源工具 — 把复杂技术拆成随手能用的作品。</text>
+    <text x="36" y="264" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" fill="#5B5F69">CSDN 4,000+ 粉丝博主</text>
+    <circle cx="184" cy="259.5" r="1.6" fill="#B5AFA0"/>
+    <text x="197" y="264" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" fill="#5B5F69">同名公众号「艺杯羹」</text>
+    <circle cx="332" cy="259.5" r="1.6" fill="#B5AFA0"/>
+    <text x="345" y="264" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" fill="#5B5F69">持续写作与开源</text>
 
-    <!-- Hairline Separator above Credential Ledger -->
-    <line x1="32" y1="238" x2="604" y2="238" stroke="#E5E2D9" stroke-width="1"/>
+    <!-- RIGHT: Clean 2x2 Counters + Focus List -->
+    <rect x="629" y="39" width="331" height="245" fill="#FFFFFF"/>
+    <line x1="628" y1="118" x2="960" y2="118" stroke="#E5E2D9" stroke-width="1"/>
+    <line x1="628" y1="198" x2="960" y2="198" stroke="#E5E2D9" stroke-width="1"/>
+    <line x1="794" y1="38" x2="794" y2="198" stroke="#E5E2D9" stroke-width="1"/>
 
-    <!-- Swiss Typographic Credentials (Optical tspan kerning, zero rainbow pills) -->
-    <text x="32" y="263" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Segoe UI', -apple-system, sans-serif" font-size="12" font-weight="600" fill="#2C2F36">阿里云专家博主<tspan fill="#B5AFA0" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-weight="400">   /   </tspan>OPC AI Agent 国一队长<tspan fill="#B5AFA0" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-weight="400">   /   </tspan>软件杯国三队长</text>
+    <text x="654" y="62" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="500" fill="#878C96">获星总数</text>
+    <text x="654" y="102" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#E84800">163</text>
 
-    <text x="32" y="286" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Segoe UI', -apple-system, sans-serif" font-size="11.5" fill="#5B5F69">CSDN 4,000+ 粉丝博主<tspan fill="#B5AFA0" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace">   ·   </tspan>同名公众号「艺杯羹」<tspan fill="#B5AFA0" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace">   ·   </tspan><tspan font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.8" fill="#878C96">PYTHON / RUST / TS / JAVA</tspan></text>
+    <text x="818" y="62" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="500" fill="#878C96">派生总数</text>
+    <text x="818" y="102" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#18191C">22</text>
 
-    <!-- ================================================================ -->
-    <!-- RIGHT INSTRUMENT PANEL (x = 636 .. 960)                          -->
-    <!-- ================================================================ -->
-    <rect x="637" y="39" width="323" height="269" fill="#FFFFFF"/>
+    <text x="654" y="142" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="500" fill="#878C96">近一年贡献</text>
+    <text x="654" y="182" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#18191C">233</text>
 
-    <!-- 2x2 Mechanical Counter Grid -->
-    <line x1="636" y1="122" x2="960" y2="122" stroke="#E5E2D9" stroke-width="1"/>
-    <line x1="636" y1="206" x2="960" y2="206" stroke="#E5E2D9" stroke-width="1"/>
-    <line x1="798" y1="38" x2="798" y2="206" stroke="#E5E2D9" stroke-width="1"/>
+    <text x="818" y="142" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="500" fill="#878C96">公开仓库</text>
+    <text x="818" y="182" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#18191C">18</text>
 
-    <!-- Cell 1: STARS (Vermilion Hero Metric) -->
-    <text x="660" y="64" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#878C96">TOTAL STARS</text>
-    <text x="660" y="106" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#E84800">163</text>
+    <text x="654" y="222" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11" font-weight="700" fill="#878C96">近期方向</text>
+    <text x="654" y="244" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" fill="#2C2F36">智能体工具<tspan fill="#B5AFA0">  ·  </tspan>内容归档<tspan fill="#B5AFA0">  ·  </tspan>本地效率软件</text>
+    <text x="654" y="264" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" fill="#5B5F69">连续活跃最长 6 天 · 累计活跃 69 天</text>
 
-    <!-- Cell 2: FORKS -->
-    <text x="820" y="64" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#878C96">TOTAL FORKS</text>
-    <text x="820" y="106" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#18191C">22</text>
-
-    <!-- Cell 3: 1Y CONTRIBS -->
-    <text x="660" y="148" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#878C96">1Y CONTRIBS</text>
-    <text x="660" y="190" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#18191C">237</text>
-
-    <!-- Cell 4: PUBLIC REPOS -->
-    <text x="820" y="148" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#878C96">PUBLIC REPOS</text>
-    <text x="820" y="190" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#18191C">19</text>
-
-    <!-- Bottom Right: Active Focus Studio Index (No duplication with 52W chart below!) -->
-    <text x="660" y="229" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.1" fill="#878C96">CURRENT FOCUS</text>
-    <text x="936" y="229" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="600" fill="#E84800">ACTIVE</text>
-
-    <text x="660" y="251" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#18191C"><tspan fill="#E84800" font-weight="700">01</tspan>  AI Agent &amp; MCP Tooling</text>
-    <text x="660" y="270" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#18191C"><tspan fill="#E84800" font-weight="700">02</tspan>  Knowledge Archiving Systems</text>
-    <text x="660" y="289" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#18191C"><tspan fill="#E84800" font-weight="700">03</tspan>  Rust Native &amp; Web Utilities</text>
-
-    <!-- Precision Swiss Crosshairs at Grid Intersections -->
-    <path d="M 631 38 H 641 M 636 33 V 43" stroke="#B5AFA0" stroke-width="1" stroke-linecap="square"/>
-    <path d="M 632 122 H 640 M 636 118 V 126" stroke="#B5AFA0" stroke-width="1" stroke-linecap="square"/>
-    <path d="M 632 206 H 640 M 636 202 V 210" stroke="#B5AFA0" stroke-width="1" stroke-linecap="square"/>
-    <path d="M 794 122 H 802 M 798 118 V 126" stroke="#B5AFA0" stroke-width="1" stroke-linecap="square"/>
+    <path d="M 623.5 38 H 632.5 M 628 33.5 V 42.5" stroke="#B5AFA0" stroke-width="1" stroke-linecap="square"/>
+    <path d="M 624 118 H 632 M 628 114 V 122" stroke="#B5AFA0" stroke-width="1" stroke-linecap="square"/>
+    <path d="M 624 198 H 632 M 628 194 V 202" stroke="#B5AFA0" stroke-width="1" stroke-linecap="square"/>
+    <path d="M 790 118 H 798 M 794 114 V 122" stroke="#B5AFA0" stroke-width="1" stroke-linecap="square"/>
   </g>
 
-  <!-- Crisp Architectural Frame -->
-  <rect x="0.5" y="0.5" width="959" height="307" rx="3" fill="none" stroke="#CCC7BA" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="959" height="283" rx="4" fill="none" stroke="#CCC7BA" stroke-width="1"/>
 </svg>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="52" viewBox="0 0 960 52" role="img" aria-label="艺杯羹 colophon">
-  <line x1="0" y1="8" x2="960" y2="8" stroke="#CCC7BA" stroke-width="1"/>
-  <rect x="0" y="7" width="36" height="2" fill="#E84800"/>
-  <text x="0" y="34" font-family="'Songti SC', 'Noto Serif SC', 'STSong', 'SimSun', Georgia, serif" font-size="13.5" font-weight="700" letter-spacing="0.8" fill="#18191C">艺杯羹  ·  超出代码之外，不在框架之中</text>
-  <text x="960" y="34" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="0.6" fill="#878C96">YIBEIGEN.CN  /  公众号「艺杯羹」  /  AUTO-SYNCED 2026.12.27</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="48" viewBox="0 0 960 48" role="img" aria-label="艺杯羹">
+  <line x1="0" y1="6" x2="960" y2="6" stroke="#CCC7BA" stroke-width="1"/>
+  <rect x="0" y="5" width="40" height="2" fill="#E84800"/>
+  <text x="0" y="32" font-family="'Songti SC', 'Noto Serif SC', 'STSong', 'SimSun', Georgia, serif" font-size="13.5" font-weight="700" letter-spacing="0.8" fill="#18191C">艺杯羹  ·  超出代码之外，不在框架之中</text>
+  <text x="960" y="32" text-anchor="end" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" fill="#878C96">个人站 yibeigen.cn  ·  公众号「艺杯羹」  ·  更新于 2026.12.27</text>
 </svg>

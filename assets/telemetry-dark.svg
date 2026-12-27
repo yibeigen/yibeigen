@@ -1,76 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="264" viewBox="0 0 960 264" role="img" aria-label="GitHub Activity &amp; Language Specification">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="264" viewBox="0 0 960 264" role="img" aria-label="近 52 周提交活跃度与代码语言分布">
   <defs>
     <clipPath id="teleClip-dark">
-      <rect x="0.5" y="0.5" width="959" height="263" rx="3"/>
+      <rect x="0.5" y="0.5" width="959" height="263" rx="4"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#teleClip-dark)">
     <rect width="960" height="264" fill="#1A1E25"/>
-
-    <!-- Vertical Split -->
     <line x1="588" y1="0" x2="588" y2="216" stroke="#3D4452" stroke-width="1"/>
 
-    <!-- LEFT: 52-Week Precision Contribution Elevation -->
-    <text x="28" y="31" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#F2F0EA">ACTIVITY ELEVATION  ·  52 WEEKS</text>
-    <text x="560" y="31" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#9BA1AC">237 CONTRIBS  /  70D ACTIVE  /  PEAK IN VERMILION</text>
+    <!-- LEFT: 52-Week Activity -->
+    <text x="28" y="31" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" font-weight="700" fill="#F2F0EA">近 52 周提交活跃度</text>
+    <text x="560" y="31" text-anchor="end" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11" fill="#9BA1AC">共 233 次贡献 · 活跃 69 天 · 高峰以朱红标注</text>
     <line x1="28" y1="42" x2="560" y2="42" stroke="#272C35" stroke-width="1"/>
 
-    <!-- Subtle Reference Elevation Lines -->
     <line x1="28" y1="76" x2="560" y2="76" stroke="#272C35" stroke-width="1" stroke-dasharray="2 4"/>
     <line x1="28" y1="128" x2="560" y2="128" stroke="#272C35" stroke-width="1" stroke-dasharray="2 4"/>
 
-    <rect x="28.0" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="38.0" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="48.1" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="58.1" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="68.2" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="78.2" y="173.0" width="6.8" height="7.0" fill="#D8D6CF"/><rect x="88.2" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="98.3" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="108.3" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="118.3" y="128.0" width="6.8" height="52.0" fill="#D8D6CF"/><rect x="128.4" y="104.4" width="6.8" height="75.6" fill="#FF550D"/><rect x="138.4" y="170.5" width="6.8" height="9.5" fill="#D8D6CF"/><rect x="148.5" y="161.1" width="6.8" height="18.9" fill="#D8D6CF"/><rect x="158.5" y="165.8" width="6.8" height="14.2" fill="#D8D6CF"/><rect x="168.5" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="178.6" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="188.6" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="198.6" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="208.7" y="146.9" width="6.8" height="33.1" fill="#D8D6CF"/><rect x="218.7" y="137.5" width="6.8" height="42.5" fill="#D8D6CF"/><rect x="228.8" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="238.8" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="248.8" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="258.9" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="268.9" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="278.9" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="289.0" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="299.0" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="309.1" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="319.1" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="329.1" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="339.2" y="170.5" width="6.8" height="9.5" fill="#D8D6CF"/><rect x="349.2" y="161.1" width="6.8" height="18.9" fill="#D8D6CF"/><rect x="359.2" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="369.3" y="132.7" width="6.8" height="47.3" fill="#D8D6CF"/><rect x="379.3" y="104.4" width="6.8" height="75.6" fill="#FF550D"/><rect x="389.4" y="118.5" width="6.8" height="61.5" fill="#D8D6CF"/><rect x="399.4" y="113.8" width="6.8" height="66.2" fill="#D8D6CF"/><rect x="409.4" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="419.5" y="104.4" width="6.8" height="75.6" fill="#FF550D"/><rect x="429.5" y="156.4" width="6.8" height="23.6" fill="#D8D6CF"/><rect x="439.5" y="137.5" width="6.8" height="42.5" fill="#D8D6CF"/><rect x="449.6" y="80.7" width="6.8" height="99.3" fill="#FF550D"/><rect x="459.6" y="76.0" width="6.8" height="104.0" fill="#FF550D"/><rect x="469.7" y="146.9" width="6.8" height="33.1" fill="#D8D6CF"/><rect x="479.7" y="137.5" width="6.8" height="42.5" fill="#D8D6CF"/><rect x="489.7" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="499.8" y="173.0" width="6.8" height="7.0" fill="#D8D6CF"/><rect x="509.8" y="113.8" width="6.8" height="66.2" fill="#D8D6CF"/><rect x="519.8" y="151.6" width="6.8" height="28.4" fill="#D8D6CF"/><rect x="529.9" y="165.8" width="6.8" height="14.2" fill="#D8D6CF"/><rect x="539.9" y="142.2" width="6.8" height="37.8" fill="#D8D6CF"/><rect x="550.0" y="161.1" width="6.8" height="18.9" fill="#D8D6CF"/>
+    <rect x="28.0" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="38.0" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="48.1" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="58.1" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="68.2" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="78.2" y="173.0" width="6.8" height="7.0" fill="#D8D6CF"/><rect x="88.2" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="98.3" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="108.3" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="118.3" y="128.0" width="6.8" height="52.0" fill="#D8D6CF"/><rect x="128.4" y="104.4" width="6.8" height="75.6" fill="#FF550D"/><rect x="138.4" y="170.5" width="6.8" height="9.5" fill="#D8D6CF"/><rect x="148.5" y="161.1" width="6.8" height="18.9" fill="#D8D6CF"/><rect x="158.5" y="165.8" width="6.8" height="14.2" fill="#D8D6CF"/><rect x="168.5" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="178.6" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="188.6" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="198.6" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="208.7" y="146.9" width="6.8" height="33.1" fill="#D8D6CF"/><rect x="218.7" y="137.5" width="6.8" height="42.5" fill="#D8D6CF"/><rect x="228.8" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="238.8" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="248.8" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="258.9" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="268.9" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="278.9" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="289.0" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="299.0" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="309.1" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="319.1" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="329.1" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="339.2" y="170.5" width="6.8" height="9.5" fill="#D8D6CF"/><rect x="349.2" y="161.1" width="6.8" height="18.9" fill="#D8D6CF"/><rect x="359.2" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="369.3" y="132.7" width="6.8" height="47.3" fill="#D8D6CF"/><rect x="379.3" y="104.4" width="6.8" height="75.6" fill="#FF550D"/><rect x="389.4" y="118.5" width="6.8" height="61.5" fill="#D8D6CF"/><rect x="399.4" y="113.8" width="6.8" height="66.2" fill="#D8D6CF"/><rect x="409.4" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="419.5" y="104.4" width="6.8" height="75.6" fill="#FF550D"/><rect x="429.5" y="156.4" width="6.8" height="23.6" fill="#D8D6CF"/><rect x="439.5" y="137.5" width="6.8" height="42.5" fill="#D8D6CF"/><rect x="449.6" y="80.7" width="6.8" height="99.3" fill="#FF550D"/><rect x="459.6" y="76.0" width="6.8" height="104.0" fill="#FF550D"/><rect x="469.7" y="146.9" width="6.8" height="33.1" fill="#D8D6CF"/><rect x="479.7" y="137.5" width="6.8" height="42.5" fill="#D8D6CF"/><rect x="489.7" y="177.0" width="6.8" height="3.0" fill="#272C35"/><rect x="499.8" y="173.0" width="6.8" height="7.0" fill="#D8D6CF"/><rect x="509.8" y="113.8" width="6.8" height="66.2" fill="#D8D6CF"/><rect x="519.8" y="151.6" width="6.8" height="28.4" fill="#D8D6CF"/><rect x="529.9" y="165.8" width="6.8" height="14.2" fill="#D8D6CF"/><rect x="539.9" y="142.2" width="6.8" height="37.8" fill="#D8D6CF"/><rect x="550.0" y="177.0" width="6.8" height="3.0" fill="#272C35"/>
     <line x1="28" y1="182" x2="560" y2="182" stroke="#3D4452" stroke-width="1"/>
 
-    <text x="28" y="198" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" fill="#737985">52 WEEKS AGO</text>
-    <text x="294" y="198" text-anchor="middle" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" fill="#737985">-26W</text>
-    <text x="560" y="198" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600" fill="#FF550D">PRESENT (2026.12.27)</text>
+    <text x="28" y="199" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="10.5" fill="#737985">一年前</text>
+    <text x="294" y="199" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="10.5" fill="#737985">半年前</text>
+    <text x="560" y="199" text-anchor="end" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="10.5" font-weight="600" fill="#FF550D">今天（2026.12.27）</text>
 
-    <!-- RIGHT: Calibrated Language Composition -->
-    <text x="616" y="31" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#F2F0EA">LANGUAGE SPECTRUM</text>
-    <text x="932" y="31" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" fill="#737985">PUBLIC REPOS</text>
+    <!-- RIGHT: Language Spectrum -->
+    <text x="616" y="31" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" font-weight="700" fill="#F2F0EA">代码语言分布</text>
+    <text x="932" y="31" text-anchor="end" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11" fill="#737985">按公开仓库统计</text>
     <line x1="616" y1="42" x2="932" y2="42" stroke="#272C35" stroke-width="1"/>
 
     <rect x="616" y="56" width="316" height="9" fill="#222730"/>
-    <rect x="616.0" y="56" width="111.6" height="9" fill="#3572A5"/><rect x="729.1" y="56" width="46.5" height="9" fill="#f1e05a"/><rect x="777.0" y="56" width="43.4" height="9" fill="#e34c26"/><rect x="821.9" y="56" width="37.4" height="9" fill="#dea584"/><rect x="860.8" y="56" width="33.7" height="9" fill="#3178c6"/><rect x="896.0" y="56" width="18.8" height="9" fill="#41b883"/><rect x="916.3" y="56" width="14.2" height="9" fill="#878C96"/>
+    <rect x="616.0" y="56" width="112.1" height="9" fill="#3572A5"/><rect x="729.6" y="56" width="45.3" height="9" fill="#f1e05a"/><rect x="776.4" y="56" width="43.6" height="9" fill="#e34c26"/><rect x="821.4" y="56" width="37.6" height="9" fill="#dea584"/><rect x="860.5" y="56" width="33.9" height="9" fill="#3178c6"/><rect x="895.9" y="56" width="34.6" height="9" fill="#878C96"/>
     <line x1="616.0" y1="67" x2="616.0" y2="71" stroke="#525B6C" stroke-width="1"/><line x1="695.0" y1="67" x2="695.0" y2="71" stroke="#525B6C" stroke-width="1"/><line x1="774.0" y1="67" x2="774.0" y2="71" stroke="#525B6C" stroke-width="1"/><line x1="853.0" y1="67" x2="853.0" y2="71" stroke="#525B6C" stroke-width="1"/><line x1="932.0" y1="67" x2="932.0" y2="71" stroke="#525B6C" stroke-width="1"/>
     
         <rect x="616" y="86.5" width="7" height="7" fill="#3572A5"/>
-        <text x="632" y="94" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#F2F0EA">Python</text>
+        <text x="632" y="94" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="600" fill="#F2F0EA">Python</text>
         <line x1="734" y1="90.5" x2="872" y2="90.5" stroke="#272C35" stroke-width="1" stroke-dasharray="2 3"/>
-        <text x="932" y="94" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" fill="#9BA1AC">35.8%</text>
+        <text x="932" y="94" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" fill="#9BA1AC">35.9%</text>
         <rect x="616" y="105.5" width="7" height="7" fill="#f1e05a"/>
-        <text x="632" y="113" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#F2F0EA">JavaScript</text>
+        <text x="632" y="113" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="600" fill="#F2F0EA">JavaScript</text>
         <line x1="734" y1="109.5" x2="872" y2="109.5" stroke="#272C35" stroke-width="1" stroke-dasharray="2 3"/>
-        <text x="932" y="113" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" fill="#9BA1AC">15.2%</text>
+        <text x="932" y="113" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" fill="#9BA1AC">14.8%</text>
         <rect x="616" y="124.5" width="7" height="7" fill="#e34c26"/>
-        <text x="632" y="132" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#F2F0EA">HTML</text>
+        <text x="632" y="132" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="600" fill="#F2F0EA">HTML</text>
         <line x1="734" y1="128.5" x2="872" y2="128.5" stroke="#272C35" stroke-width="1" stroke-dasharray="2 3"/>
-        <text x="932" y="132" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" fill="#9BA1AC">14.2%</text>
+        <text x="932" y="132" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" fill="#9BA1AC">14.3%</text>
         <rect x="616" y="143.5" width="7" height="7" fill="#dea584"/>
-        <text x="632" y="151" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#F2F0EA">Rust</text>
+        <text x="632" y="151" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="600" fill="#F2F0EA">Rust</text>
         <line x1="734" y1="147.5" x2="872" y2="147.5" stroke="#272C35" stroke-width="1" stroke-dasharray="2 3"/>
-        <text x="932" y="151" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" fill="#9BA1AC">12.3%</text>
+        <text x="932" y="151" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" fill="#9BA1AC">12.4%</text>
         <rect x="616" y="162.5" width="7" height="7" fill="#3178c6"/>
-        <text x="632" y="170" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#F2F0EA">TypeScript</text>
+        <text x="632" y="170" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="600" fill="#F2F0EA">TypeScript</text>
         <line x1="734" y1="166.5" x2="872" y2="166.5" stroke="#272C35" stroke-width="1" stroke-dasharray="2 3"/>
-        <text x="932" y="170" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" fill="#9BA1AC">11.1%</text>
-        <rect x="616" y="181.5" width="7" height="7" fill="#41b883"/>
-        <text x="632" y="189" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#F2F0EA">Vue</text>
+        <text x="932" y="170" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" fill="#9BA1AC">11.2%</text>
+        <rect x="616" y="181.5" width="7" height="7" fill="#878C96"/>
+        <text x="632" y="189" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="600" fill="#F2F0EA">其他</text>
         <line x1="734" y1="185.5" x2="872" y2="185.5" stroke="#272C35" stroke-width="1" stroke-dasharray="2 3"/>
-        <text x="932" y="189" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" fill="#9BA1AC">6.4%</text>
+        <text x="932" y="189" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" fill="#9BA1AC">11.4%</text>
 
-    <!-- BOTTOM INTEGRATED TECH STACK RAIL -->
+    <!-- Bottom Stack Rail -->
     <rect x="0" y="216" width="960" height="48" fill="#12151A"/>
     <line x1="0" y1="216" x2="960" y2="216" stroke="#3D4452" stroke-width="1"/>
-    <rect x="28" y="236" width="7" height="7" fill="#FF550D"/>
-    <text x="44" y="244" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#F2F0EA">STACK</text>
-    <line x1="104" y1="229" x2="104" y2="251" stroke="#3D4452" stroke-width="1"/>
-    <text x="122" y="244" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#D8D6CF">Python · Rust · TypeScript · Java · React / Vue / Astro · AI Agents &amp; MCP · Node.js · Docker / Linux · Cloudflare</text>
+    <rect x="28" y="236.5" width="7" height="7" fill="#FF550D"/>
+    <text x="44" y="244.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" font-weight="700" fill="#F2F0EA">常用技术</text>
+    <line x1="108" y1="229" x2="108" y2="251" stroke="#3D4452" stroke-width="1"/>
+    <text x="126" y="244.5" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#D8D6CF">Python · Rust · TypeScript · Java · React · Vue · Astro · Node.js · Docker · Linux · Cloudflare</text>
 
     <path d="M 583 216 H 593 M 588 211 V 221" stroke="#525B6C" stroke-width="1" stroke-linecap="square"/>
   </g>
 
-  <rect x="0.5" y="0.5" width="959" height="263" rx="3" fill="none" stroke="#3D4452" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="959" height="263" rx="4" fill="none" stroke="#3D4452" stroke-width="1"/>
 </svg>

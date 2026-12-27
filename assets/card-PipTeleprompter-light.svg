@@ -1,30 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="470" height="154" viewBox="0 0 470 154" role="img" aria-label="PipTeleprompter">
-  <!-- Subtle Physical Tactile Stem Shadow -->
-  <rect x="1" y="3.5" width="468" height="149.5" rx="3" fill="#DDD9CE"/>
-  <!-- Crisp Studio Surface -->
-  <rect x="1" y="1" width="468" height="149.5" rx="3" fill="#FFFFFF" stroke="#CCC7BA" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="148" viewBox="0 0 470 148" role="img" aria-label="PipTeleprompter">
+  <rect x="1" y="3.5" width="468" height="143.5" rx="3.5" fill="#DDD9CE"/>
+  <rect x="1" y="1" width="468" height="143.5" rx="3.5" fill="#FFFFFF" stroke="#CCC7BA" stroke-width="1"/>
+  <rect x="1.5" y="1.5" width="3.5" height="142.5" fill="#CCC7BA"/>
 
-  <!-- Left Subtle Architectural Strip -->
-  <rect x="1.5" y="1.5" width="4" height="148.5" fill="#CCC7BA"/>
+  <!-- Category Pill (Pure Chinese) + Live Star Badge -->
+  <rect x="20" y="14" width="57" height="20" rx="2.5" fill="#EFECE5"/>
+  <text x="48.5" y="27.5" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="10.5" font-weight="600" fill="#5B5F69">创作效率</text>
 
-  <!-- Top Row: Catalog Number + Category + Live Star Readout -->
-  <text x="20" y="26" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#E84800">03</text>
-  <text x="42" y="26" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.9" fill="#878C96">/  CREATOR UTILITY</text>
+  <rect x="413" y="14" width="39" height="21" rx="2.5" fill="#EFECE5" stroke="#E5E2D9" stroke-width="1"/>
+  <text x="432.5" y="28" text-anchor="middle" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.8" font-weight="700" fill="#18191C">★ 9</text>
 
-  <rect x="413" y="12" width="39" height="21" rx="2.5" fill="#EFECE5" stroke="#E5E2D9" stroke-width="1"/>
-  <text x="432.5" y="26" text-anchor="middle" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.8" font-weight="700" fill="#18191C">★ 9</text>
+  <!-- Repo Title + Honest Chinese Description -->
+  <text x="20" y="61" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="18.5" font-weight="800" fill="#18191C">PipTeleprompter</text>
+  <text x="20" y="85" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12.5" font-weight="500" fill="#2C2F36">智能语音跟读画中画悬浮提词器</text>
+  <text x="20" y="103" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" fill="#5B5F69">语音自动滚动与镜像模式，纯本地安全运行，适合录课直播</text>
 
-  <!-- Project Title -->
-  <text x="20" y="61" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Segoe UI', -apple-system, sans-serif" font-size="19.5" font-weight="800" letter-spacing="-0.2" fill="#18191C">PipTeleprompter</text>
-
-  <!-- Crisp Honest 2-Line Description -->
-  <text x="20" y="86" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#2C2F36">智能语音跟读画中画（PiP）悬浮提词器</text>
-  <text x="20" y="105" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Segoe UI', -apple-system, sans-serif" font-size="12" fill="#5B5F69">AI 语音自动滚动 · 镜像模式 · 100% 本地安全架构</text>
-
-  <!-- Footer Spec Rail -->
-  <line x1="20" y1="120" x2="452" y2="120" stroke="#E5E2D9" stroke-width="1"/>
-  <rect x="20" y="131" width="7" height="7" fill="#D4A72C"/>
-  <text x="34" y="138.5" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" fill="#18191C">JavaScript</text>
-  <text x="109" y="138.5" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#878C96">·  pip.305758.xyz  ·  1 forks</text>
-  <text x="452" y="138.5" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#E84800">→</text>
+  <!-- Footer Rail -->
+  <line x1="20" y1="116" x2="452" y2="116" stroke="#E5E2D9" stroke-width="1"/>
+  <rect x="20" y="126.5" width="7" height="7" fill="#D4A72C"/>
+  <text x="33" y="134" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" fill="#18191C">JavaScript</text>
+  <text x="110" y="134" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="10.8" fill="#878C96">1 次派生</text>
+  <text x="452" y="134" text-anchor="end" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11" font-weight="600" fill="#E84800">查看仓库 →</text>
 </svg>
