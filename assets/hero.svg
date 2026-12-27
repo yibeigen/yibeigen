@@ -222,8 +222,8 @@
         <rect width="144" height="46" rx="11" fill="#0d1527" fill-opacity="0.94" stroke="#34d399" stroke-opacity="0.48" stroke-width="1"/>
         <rect x="14" y="0" width="44" height="1.8" rx="0.9" fill="#34d399" opacity="0.9"/>
         <text x="14" y="19" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" letter-spacing="0.8" fill="#94a3b8">1Y CONTRIBS</text>
-        <text x="14" y="37" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" font-weight="800" fill="#34d399">⚡ 233</text>
-        <text x="132" y="36" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#94a3b8">18 repos</text>
+        <text x="14" y="37" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" font-weight="800" fill="#34d399">⚡ 236</text>
+        <text x="132" y="36" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#94a3b8">19 repos</text>
       </g>
     </g>
 
