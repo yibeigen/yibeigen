@@ -65,11 +65,11 @@
 
     <!-- Cell 3: 1Y CONTRIBS -->
     <text x="660" y="148" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#878C96">1Y CONTRIBS</text>
-    <text x="660" y="190" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#18191C">233</text>
+    <text x="660" y="190" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#18191C">237</text>
 
     <!-- Cell 4: PUBLIC REPOS -->
     <text x="820" y="148" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#878C96">PUBLIC REPOS</text>
-    <text x="820" y="190" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#18191C">18</text>
+    <text x="820" y="190" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#18191C">19</text>
 
     <!-- Bottom Right: Active Focus Studio Index (No duplication with 52W chart below!) -->
     <text x="660" y="229" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.1" fill="#878C96">CURRENT FOCUS</text>
