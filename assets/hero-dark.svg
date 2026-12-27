@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="308" viewBox="0 0 960 308" role="img" aria-label="艺杯羹 YIBEIGEN — 超出代码之外，不在框架之中">
+  <defs>
+    <clipPath id="heroClip-dark">
+      <rect x="0.5" y="0.5" width="959" height="307" rx="3"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip-dark)">
+    <!-- Archival Paper / Studio Slate Base -->
+    <rect width="960" height="308" fill="#12151A"/>
+
+    <!-- Top Specification Header Band -->
+    <rect x="0" y="0" width="960" height="38" fill="#1A1E25"/>
+    <line x1="0" y1="38" x2="960" y2="38" stroke="#272C35" stroke-width="1"/>
+
+    <!-- Vermilion Signal Square (Dieter Rams Hardware Indicator) -->
+    <rect x="28" y="15" width="8" height="8" fill="#FF550D"/>
+    <text x="46" y="23" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#F2F0EA">YIBEIGEN STUDIO<tspan fill="#737985" font-weight="400" letter-spacing="0.8">   /   PROFILE SPEC. 2026</tspan></text>
+
+    <text x="932" y="23" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="0.9" fill="#9BA1AC">CHINA  ·  YIBEIGEN.CN  ·  SYNC 2026.12.27</text>
+
+    <!-- Primary Vertical Structural Spine -->
+    <line x1="636" y1="38" x2="636" y2="308" stroke="#3D4452" stroke-width="1"/>
+
+    <!-- ================================================================ -->
+    <!-- LEFT EDITORIAL ZONE (x = 0 .. 636)                               -->
+    <!-- ================================================================ -->
+    <text x="32" y="76" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#FF550D">NO. 01  —  INDEPENDENT BUILDER</text>
+
+    <!-- Monumental Brand Lockup -->
+    <text x="30" y="142" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Segoe UI', -apple-system, sans-serif" font-size="56" font-weight="900" letter-spacing="2" fill="#F2F0EA">艺杯羹</text>
+    <rect x="218" y="130" width="11" height="11" fill="#FF550D"/>
+    <text x="242" y="141" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="23" font-weight="600" letter-spacing="3.2" fill="#9BA1AC">YIBEIGEN</text>
+
+    <!-- Manifesto Quote (Crisp Vermilion Vertical Rule) -->
+    <rect x="32" y="168" width="3" height="44" fill="#FF550D"/>
+    <text x="48" y="187" font-family="'Songti SC', 'Noto Serif SC', 'STSong', 'SimSun', Georgia, serif" font-size="19" font-weight="700" letter-spacing="1.2" fill="#F2F0EA">超出代码之外，不在框架之中</text>
+    <text x="48" y="210" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#9BA1AC">专注 AI 实战开发、全栈工程与开源工具 — 把复杂技术拆成随手能用的作品。</text>
+
+    <!-- Hairline Separator above Credential Ledger -->
+    <line x1="32" y1="238" x2="604" y2="238" stroke="#272C35" stroke-width="1"/>
+
+    <!-- Swiss Typographic Credentials (Optical tspan kerning, zero rainbow pills) -->
+    <text x="32" y="263" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Segoe UI', -apple-system, sans-serif" font-size="12" font-weight="600" fill="#D8D6CF">阿里云专家博主<tspan fill="#525B6C" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-weight="400">   /   </tspan>OPC AI Agent 国一队长<tspan fill="#525B6C" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-weight="400">   /   </tspan>软件杯国三队长</text>
+
+    <text x="32" y="286" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Segoe UI', -apple-system, sans-serif" font-size="11.5" fill="#9BA1AC">CSDN 4,000+ 粉丝博主<tspan fill="#525B6C" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace">   ·   </tspan>同名公众号「艺杯羹」<tspan fill="#525B6C" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace">   ·   </tspan><tspan font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.8" fill="#737985">PYTHON / RUST / TS / JAVA</tspan></text>
+
+    <!-- ================================================================ -->
+    <!-- RIGHT INSTRUMENT PANEL (x = 636 .. 960)                          -->
+    <!-- ================================================================ -->
+    <rect x="637" y="39" width="323" height="269" fill="#1A1E25"/>
+
+    <!-- 2x2 Mechanical Counter Grid -->
+    <line x1="636" y1="122" x2="960" y2="122" stroke="#272C35" stroke-width="1"/>
+    <line x1="636" y1="206" x2="960" y2="206" stroke="#272C35" stroke-width="1"/>
+    <line x1="798" y1="38" x2="798" y2="206" stroke="#272C35" stroke-width="1"/>
+
+    <!-- Cell 1: STARS (Vermilion Hero Metric) -->
+    <text x="660" y="64" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#737985">TOTAL STARS</text>
+    <text x="660" y="106" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#FF550D">163</text>
+
+    <!-- Cell 2: FORKS -->
+    <text x="820" y="64" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#737985">TOTAL FORKS</text>
+    <text x="820" y="106" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#F2F0EA">22</text>
+
+    <!-- Cell 3: 1Y CONTRIBS -->
+    <text x="660" y="148" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#737985">1Y CONTRIBS</text>
+    <text x="660" y="190" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#F2F0EA">233</text>
+
+    <!-- Cell 4: PUBLIC REPOS -->
+    <text x="820" y="148" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#737985">PUBLIC REPOS</text>
+    <text x="820" y="190" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-1" fill="#F2F0EA">18</text>
+
+    <!-- Bottom Right: Active Focus Studio Index (No duplication with 52W chart below!) -->
+    <text x="660" y="229" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.1" fill="#737985">CURRENT FOCUS</text>
+    <text x="936" y="229" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="600" fill="#FF550D">ACTIVE</text>
+
+    <text x="660" y="251" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#F2F0EA"><tspan fill="#FF550D" font-weight="700">01</tspan>  AI Agent &amp; MCP Tooling</text>
+    <text x="660" y="270" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#F2F0EA"><tspan fill="#FF550D" font-weight="700">02</tspan>  Knowledge Archiving Systems</text>
+    <text x="660" y="289" font-family="'IBM Plex Mono', 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#F2F0EA"><tspan fill="#FF550D" font-weight="700">03</tspan>  Rust Native &amp; Web Utilities</text>
+
+    <!-- Precision Swiss Crosshairs at Grid Intersections -->
+    <path d="M 631 38 H 641 M 636 33 V 43" stroke="#525B6C" stroke-width="1" stroke-linecap="square"/>
+    <path d="M 632 122 H 640 M 636 118 V 126" stroke="#525B6C" stroke-width="1" stroke-linecap="square"/>
+    <path d="M 632 206 H 640 M 636 202 V 210" stroke="#525B6C" stroke-width="1" stroke-linecap="square"/>
+    <path d="M 794 122 H 802 M 798 118 V 126" stroke="#525B6C" stroke-width="1" stroke-linecap="square"/>
+  </g>
+
+  <!-- Crisp Architectural Frame -->
+  <rect x="0.5" y="0.5" width="959" height="307" rx="3" fill="none" stroke="#3D4452" stroke-width="1"/>
+</svg>
